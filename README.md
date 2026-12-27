@@ -1,6 +1,6 @@
 # Email Generation Assistant
 
-A professional email generation service built with FastAPI, LangGraph, and advanced prompt engineering techniques. Includes a comprehensive evaluation framework for measuring email quality across multiple dimensions.
+A professional email generation service built with FastAPI, LangChain, and advanced prompt engineering techniques. Includes a comprehensive evaluation framework for measuring email quality across multiple dimensions.
 
 ## Project Structure
 
@@ -36,7 +36,7 @@ evaluatio-ai-email-generation/
 ## Tech Stack
 
 - **FastAPI**: Modern, fast web framework for building APIs
-- **LangChain & LangGraph**: LLM orchestration and agent workflows
+- **LangChain**: Prompt templates, model calls and structured output
 - **SQLAlchemy**: ORM for database operations
 - **Pydantic**: Data validation and settings management
 - **uv**: Fast Python package installer and resolver

@@ -26,7 +26,7 @@ async def create_and_store_email(
     """
     
     try:
-        # Generate email using LangGraph + LLM with advanced prompting
+        # Generate email using LangChain + LLM with advanced prompting
         email_data = await generate_email(
             intent=request.intent,
             key_facts=request.key_facts,

@@ -10,7 +10,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title="Email Generation Assistant",
-    description="Professional email generation using LangGraph and advanced prompting techniques",
+    description="Professional email generation using LangChain and advanced prompting techniques",
     version="0.1.0",
     lifespan=lifespan
 )
